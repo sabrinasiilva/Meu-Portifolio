@@ -2,7 +2,7 @@ import { ArrowRight, Download } from 'lucide-react'
 import { usePreferences } from '../context/Preferences'
 import { links } from '../content'
 import { asset } from '../lib/asset'
-import { Badge, ButtonLink, Reveal, Section, Tags } from './ui'
+import { Badge, ButtonLink, Section, Tags } from './ui'
 
 export function Projects() {
   const { projects: p } = usePreferences().t
@@ -10,8 +10,8 @@ export function Projects() {
 
   return (
     <Section id="projects" title={p.title}>
-      <Reveal>
-        <article className="grid overflow-hidden rounded-3xl border border-line transition hover:-translate-y-1 hover:shadow-xl md:grid-cols-[1fr_320px]">
+      <div>
+        <article className="grid overflow-hidden rounded-3xl border border-line md:grid-cols-[1fr_320px]">
           <div className="flex flex-col gap-4 p-6 sm:p-8">
             <ul className="flex flex-wrap gap-2">
               {f.badges.map((badge, i) => (
@@ -58,12 +58,12 @@ export function Projects() {
             />
           </a>
         </article>
-      </Reveal>
+      </div>
 
-      <div className="mt-6 grid gap-6 md:grid-cols-2">
+      <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {p.items.map(projeto => (
-          <Reveal key={projeto.name}>
-            <article className="flex h-full flex-col overflow-hidden rounded-3xl border border-line transition hover:-translate-y-1 hover:shadow-xl">
+          <div key={projeto.name}>
+            <article className="flex h-full flex-col overflow-hidden rounded-3xl border border-line">
               <img
                 src={asset(projeto.image)}
                 alt={projeto.imageAlt}
@@ -84,7 +84,7 @@ export function Projects() {
                 {projeto.note && <p className="text-xs text-muted">{projeto.note}</p>}
               </div>
             </article>
-          </Reveal>
+          </div>
         ))}
       </div>
     </Section>

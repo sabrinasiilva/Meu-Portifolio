@@ -1,36 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
-
-/** Aparece com fade e sobe um pouco quando entra na tela. */
-export function Reveal({ children, className = '' }: { children: ReactNode; className?: string }) {
-  const ref = useRef<HTMLDivElement>(null)
-  const [visivel, setVisivel] = useState(false)
-
-  useEffect(() => {
-    const el = ref.current
-    if (!el) return
-    if (!('IntersectionObserver' in window)) {
-      setVisivel(true)
-      return
-    }
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setVisivel(true)
-          observer.disconnect()
-        }
-      },
-      { threshold: 0.1 },
-    )
-    observer.observe(el)
-    return () => observer.disconnect()
-  }, [])
-
-  return (
-    <div ref={ref} className={`reveal ${visivel ? 'visible' : ''} ${className}`}>
-      {children}
-    </div>
-  )
-}
+import type { ReactNode } from 'react'
 
 export function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
   return (

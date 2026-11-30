@@ -44,7 +44,7 @@ export function Header({ variant = 'home' }: { variant?: 'home' | 'case' }) {
                     <a
                       href={`#${item.id}`}
                       aria-current={ativo === item.id ? 'true' : undefined}
-                      className={`relative py-1 transition after:absolute after:inset-x-0 after:-bottom-1 after:h-0.5 after:origin-left after:rounded-full after:bg-linear-to-r after:from-brand-blue after:to-brand-pink after:transition-transform ${
+                      className={`relative py-1 transition after:absolute after:inset-x-0 after:-bottom-1 after:h-0.5 after:origin-left after:rounded-full after:bg-accent after:transition-transform ${
                         ativo === item.id
                           ? 'text-white after:scale-x-100'
                           : 'text-white/75 after:scale-x-0 hover:text-white hover:after:scale-x-100'

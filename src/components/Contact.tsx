@@ -3,7 +3,7 @@ import { Check, Copy, Mail } from 'lucide-react'
 import { usePreferences } from '../context/Preferences'
 import { links } from '../content'
 import { GithubIcon, LinkedinIcon, WhatsappIcon } from './BrandIcons'
-import { ButtonLink, Reveal } from './ui'
+import { ButtonLink } from './ui'
 
 export function Contact() {
   const { t } = usePreferences()
@@ -26,7 +26,7 @@ export function Contact() {
 
   return (
     <section id="contact" className="mx-auto max-w-[1080px] px-4 py-20 text-center sm:px-6">
-      <Reveal className="flex flex-col items-center gap-5">
+      <div className="flex flex-col items-center gap-5">
         <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">{t.contact.title}</h2>
         <p className="text-muted">{t.contact.lead}</p>
 
@@ -61,7 +61,7 @@ export function Contact() {
             <GithubIcon className="size-4" /> GitHub
           </ButtonLink>
         </div>
-      </Reveal>
+      </div>
     </section>
   )
 }

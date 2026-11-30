@@ -16,7 +16,6 @@ export interface Project {
   note?: string
 }
 
-export type HighlightIcon = 'workflow' | 'plug' | 'check' | 'users'
 export type SkillGroupIcon = 'work' | 'code' | 'study'
 
 export interface CaseStudy {
@@ -107,7 +106,6 @@ export interface Content {
   }
   skills: {
     title: string
-    highlights: { icon: HighlightIcon; title: string; text: string }[]
     groups: { icon: SkillGroupIcon; title: string; tags: string[] }[]
   }
   about: { title: string; paragraphs: string[]; location: string; languages: string }

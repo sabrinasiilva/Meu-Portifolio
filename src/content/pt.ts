@@ -28,7 +28,7 @@ export const pt: Content = {
     hello: 'Olá, eu sou a',
     photoAlt: 'Foto de Sabrina Silva',
     role: 'Desenvolvedora de Software',
-    tagline: 'Transformo regra de negócio em interface.',
+    tagline: 'Front-end na Populis, back-end e IA nos meus projetos.',
     lead:
       'Estagiária de desenvolvimento na Populis, onde crio telas em React e TypeScript e modelo workflows para uma plataforma de folha de pagamento e RH. Estudo Engenharia de Software na UMC.',
     ctaProjects: 'Ver projetos',
@@ -128,28 +128,6 @@ export const pt: Content = {
   },
   skills: {
     title: 'Skills',
-    highlights: [
-      {
-        icon: 'workflow',
-        title: 'Workflows e regras de negócio',
-        text: 'Modelo processos em BPMN e transformo em fluxos que o sistema executa, com regras configuradas em JSON.',
-      },
-      {
-        icon: 'plug',
-        title: 'APIs dos dois lados',
-        text: 'No trabalho, integro o front-end com APIs REST. Nos projetos, construo as APIs: autenticação JWT, documentação Swagger e deploy.',
-      },
-      {
-        icon: 'check',
-        title: 'Do teste à produção',
-        text: 'Testo em homologação e produção, escrevo testes automatizados, versiono com branches e documento o que entrego.',
-      },
-      {
-        icon: 'users',
-        title: 'Times ágeis',
-        text: 'Trabalho em sprints com Scrum e organizo as demandas em quadros Kanban.',
-      },
-    ],
     groups: [
       {
         icon: 'work',
@@ -159,7 +137,7 @@ export const pt: Content = {
       {
         icon: 'code',
         title: 'Em projetos',
-        tags: ['JavaScript', 'HTML/CSS', 'Python', 'Flask', 'PHP', 'Java', 'Servlet/JSP', 'Dart', 'Flutter', 'GitHub Actions', 'MySQL', 'PostgreSQL', 'SQLite', 'Firebase', 'Gemini API', 'FastAPI', 'Docker', 'Avaliação de LLMs', 'pytest'],
+        tags: ['JavaScript', 'HTML/CSS', 'Python', 'Flask', 'PHP', 'Java', 'Servlet/JSP', 'Dart', 'Flutter', 'GitHub Actions', 'MySQL', 'PostgreSQL', 'SQLite', 'Firebase', 'Gemini API', 'FastAPI', 'Docker', 'pytest'],
       },
       {
         icon: 'study',

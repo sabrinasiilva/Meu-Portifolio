@@ -10,8 +10,7 @@
   --color-ink: var(--text);
   --color-muted: var(--muted);
   --color-line: var(--border);
-  --color-brand-blue: #009dff;
-  --color-brand-pink: #ff00ff;
+  --color-accent: var(--accent);
 }
 
 :root {
@@ -20,6 +19,7 @@
   --text: #111114;
   --muted: #5d5d66;
   --border: #e4e4ea;
+  --accent: #c026d3;
 }
 
 .dark {
@@ -28,6 +28,7 @@
   --text: #f2f2f5;
   --muted: #a2a2ad;
   --border: #2a2a32;
+  --accent: #e879f9;
 }
 
 html {
@@ -42,44 +43,17 @@ body {
 }
 
 ::selection {
-  background: color-mix(in srgb, var(--color-brand-pink) 25%, transparent);
+  background: color-mix(in srgb, var(--accent) 25%, transparent);
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-brand-blue);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
   border-radius: 6px;
-}
-
-.text-gradient {
-  background: linear-gradient(90deg, var(--color-brand-blue), var(--color-brand-pink));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-/* Animação de entrada das seções */
-.reveal {
-  opacity: 0;
-  transform: translateY(16px);
-  transition:
-    opacity 0.6s ease,
-    transform 0.6s ease;
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-
-  .reveal {
-    opacity: 1;
-    transform: none;
-    transition: none;
   }
 }

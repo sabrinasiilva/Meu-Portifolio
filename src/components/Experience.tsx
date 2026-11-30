@@ -1,12 +1,12 @@
 import { usePreferences } from '../context/Preferences'
-import { Reveal, Section, Tags } from './ui'
+import { Section, Tags } from './ui'
 
 export function Experience() {
   const { experience: e } = usePreferences().t
 
   return (
     <Section id="experience" title={e.title}>
-      <Reveal>
+      <div>
         <article className="flex flex-col gap-5 rounded-3xl border border-line p-6 sm:p-8">
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
@@ -30,9 +30,9 @@ export function Experience() {
 
           <Tags items={e.tags} />
         </article>
-      </Reveal>
+      </div>
 
-      <Reveal className="mt-12">
+      <div className="mt-12">
         <h3 className="mb-5 text-xl font-semibold">{e.educationTitle}</h3>
         <ol className="ml-1 border-l-2 border-line">
           {e.education.map(item => (
@@ -45,7 +45,7 @@ export function Experience() {
             </li>
           ))}
         </ol>
-      </Reveal>
+      </div>
     </Section>
   )
 }

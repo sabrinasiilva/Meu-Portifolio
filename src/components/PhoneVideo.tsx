@@ -9,10 +9,6 @@ export function PhoneVideo({ ariaLabel, className = '' }: { ariaLabel: string; c
 
   return (
     <div className={`relative mx-auto w-[min(260px,70vw)] ${className}`}>
-      <div
-        className="pointer-events-none absolute -inset-12 rounded-full bg-linear-to-br from-brand-blue/25 to-brand-pink/25 blur-3xl"
-        aria-hidden
-      />
       <div className="relative rounded-[2.4rem] bg-[#111114] p-2.5 shadow-2xl ring-1 ring-black/5 dark:ring-white/10">
         <video
           ref={ref}

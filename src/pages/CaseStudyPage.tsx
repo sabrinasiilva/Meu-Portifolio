@@ -3,7 +3,7 @@ import { ArrowDown, ArrowRight, Database, Download, GitBranch, Server, Smartphon
 import { Footer } from '../components/Footer'
 import { Header } from '../components/Header'
 import { PhoneVideo } from '../components/PhoneVideo'
-import { Badge, ButtonLink, Reveal } from '../components/ui'
+import { Badge, ButtonLink } from '../components/ui'
 import { usePreferences } from '../context/Preferences'
 import { links } from '../content'
 import type { CaseStudy } from '../content/types'
@@ -11,10 +11,10 @@ import { asset } from '../lib/asset'
 
 function Bloco({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <Reveal className="py-10 sm:py-12">
+    <div className="py-10 sm:py-12">
       <h2 className="mb-5 text-2xl font-semibold tracking-tight sm:text-3xl">{title}</h2>
       {children}
-    </Reveal>
+    </div>
   )
 }
 
@@ -44,7 +44,7 @@ function Arquitetura({ a }: { a: CaseStudy['architecture'] }) {
   return (
     <div className="rounded-3xl border border-line bg-surface/60 p-4 sm:p-6">
       <div className="grid items-center gap-3 lg:grid-cols-[1fr_auto_1.2fr_auto_1fr]">
-        <Caixa titulo={a.app} icone={<Smartphone className="size-5 text-brand-blue" aria-hidden />}>
+        <Caixa titulo={a.app} icone={<Smartphone className="size-5 text-accent" aria-hidden />}>
           <ul className="flex flex-col gap-2">
             {a.appItems.map(texto => (
               <li key={texto} className={item}>
@@ -54,7 +54,7 @@ function Arquitetura({ a }: { a: CaseStudy['architecture'] }) {
           </ul>
         </Caixa>
         <Seta />
-        <Caixa titulo={a.api} icone={<Server className="size-5 text-brand-pink" aria-hidden />}>
+        <Caixa titulo={a.api} icone={<Server className="size-5 text-accent" aria-hidden />}>
           <ol className="flex flex-col gap-2">
             {a.apiLayers.map((camada, i) => (
               <li key={camada} className={`${item} border-l-4`} style={{ borderLeftColor: ['#009dff', '#8a4fff', '#ff00ff'][i] }}>
@@ -102,7 +102,7 @@ export function CaseStudyPage() {
             </ul>
             <div>
               <h1 className="text-5xl font-semibold tracking-tight sm:text-6xl">{c.title}</h1>
-              <p className="text-gradient mt-2 w-fit text-xl font-medium sm:text-2xl">{c.subtitle}</p>
+              <p className="text-accent mt-2 w-fit text-xl font-medium sm:text-2xl">{c.subtitle}</p>
             </div>
             <p className="max-w-xl text-lg leading-relaxed text-muted">{c.intro}</p>
             <div className="flex flex-wrap gap-3">
@@ -154,7 +154,7 @@ export function CaseStudyPage() {
             <div className="grid gap-4 sm:grid-cols-2">
               {c.decisions.items.map((d, i) => (
                 <article key={d.title} className="flex flex-col gap-2 rounded-2xl border border-line p-5">
-                  <span className="text-gradient w-fit text-sm font-semibold">0{i + 1}</span>
+                  <span className="text-accent w-fit text-sm font-semibold">0{i + 1}</span>
                   <h3 className="font-semibold">{d.title}</h3>
                   <p className="text-sm leading-relaxed text-muted">{d.text}</p>
                 </article>
@@ -164,13 +164,13 @@ export function CaseStudyPage() {
         </div>
 
         <div className="mx-auto max-w-[1080px] px-4 sm:px-6">
-          <Reveal className="py-10 sm:py-12">
+          <div className="py-10 sm:py-12">
             <div className="mx-auto max-w-3xl">
               <h2 className="mb-3 text-2xl font-semibold tracking-tight sm:text-3xl">{c.architecture.title}</h2>
               <p className="mb-6 leading-relaxed text-muted">{c.architecture.text}</p>
             </div>
             <Arquitetura a={c.architecture} />
-          </Reveal>
+          </div>
         </div>
 
         <div className="mx-auto max-w-3xl divide-y divide-line px-4 sm:px-6">
@@ -180,7 +180,7 @@ export function CaseStudyPage() {
                 <div key={n.label} className="rounded-2xl bg-surface p-4">
                   <dt className="sr-only">{n.label}</dt>
                   <dd>
-                    <span className="text-gradient block w-fit text-3xl font-semibold">{n.value}</span>
+                    <span className="text-accent block w-fit text-3xl font-semibold">{n.value}</span>
                     <span className="mt-1 block text-sm leading-snug text-muted">{n.label}</span>
                   </dd>
                 </div>
@@ -191,7 +191,7 @@ export function CaseStudyPage() {
           <Bloco title={c.learnings.title}>
             <ul className="flex flex-col gap-3">
               {c.learnings.items.map(texto => (
-                <li key={texto} className="relative pl-6 text-lg leading-relaxed before:absolute before:top-[0.7em] before:left-0 before:size-2 before:rounded-full before:bg-linear-to-r before:from-brand-blue before:to-brand-pink">
+                <li key={texto} className="relative pl-6 text-lg leading-relaxed before:absolute before:top-[0.7em] before:left-0 before:size-2 before:rounded-full before:bg-accent">
                   {texto}
                 </li>
               ))}
@@ -207,7 +207,7 @@ export function CaseStudyPage() {
           </Bloco>
         </div>
 
-        <Reveal className="mx-auto my-16 max-w-3xl px-4 sm:px-6">
+        <div className="mx-auto my-16 max-w-3xl px-4 sm:px-6">
           <div className="flex flex-col items-center gap-4 rounded-3xl bg-surface px-6 py-10 text-center">
             <h2 className="text-2xl font-semibold">{c.cta.title}</h2>
             <p className="text-muted">{c.cta.text}</p>
@@ -215,7 +215,7 @@ export function CaseStudyPage() {
               {c.cta.button} <ArrowRight className="size-4" aria-hidden />
             </ButtonLink>
           </div>
-        </Reveal>
+        </div>
       </main>
       <Footer />
     </>

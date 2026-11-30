@@ -28,7 +28,7 @@ export const en: Content = {
     hello: "Hi, I'm",
     photoAlt: 'Photo of Sabrina Silva',
     role: 'Software Developer',
-    tagline: 'I turn business rules into interfaces.',
+    tagline: 'Front-end at Populis, back-end and AI in my own projects.',
     lead:
       'Development intern at Populis, where I build React and TypeScript screens and design workflows for a payroll and HR platform. Software Engineering student at UMC, Brazil.',
     ctaProjects: 'See projects',
@@ -128,28 +128,6 @@ export const en: Content = {
   },
   skills: {
     title: 'Skills',
-    highlights: [
-      {
-        icon: 'workflow',
-        title: 'Workflows and business rules',
-        text: 'I design processes in BPMN and turn them into flows the system runs, with rules configured in JSON.',
-      },
-      {
-        icon: 'plug',
-        title: 'APIs from both sides',
-        text: 'At work, I connect the front-end to REST APIs. In my projects, I build the APIs: JWT authentication, Swagger docs and deployment.',
-      },
-      {
-        icon: 'check',
-        title: 'From testing to production',
-        text: 'I test in staging and production, write automated tests, use branches and document what I ship.',
-      },
-      {
-        icon: 'users',
-        title: 'Agile teams',
-        text: 'I work in Scrum sprints and organize tasks on Kanban boards.',
-      },
-    ],
     groups: [
       {
         icon: 'work',
@@ -159,7 +137,7 @@ export const en: Content = {
       {
         icon: 'code',
         title: 'In projects',
-        tags: ['JavaScript', 'HTML/CSS', 'Python', 'Flask', 'PHP', 'Java', 'Servlet/JSP', 'Dart', 'Flutter', 'GitHub Actions', 'MySQL', 'PostgreSQL', 'SQLite', 'Firebase', 'Gemini API', 'FastAPI', 'Docker', 'LLM evaluation', 'pytest'],
+        tags: ['JavaScript', 'HTML/CSS', 'Python', 'Flask', 'PHP', 'Java', 'Servlet/JSP', 'Dart', 'Flutter', 'GitHub Actions', 'MySQL', 'PostgreSQL', 'SQLite', 'Firebase', 'Gemini API', 'FastAPI', 'Docker', 'pytest'],
       },
       {
         icon: 'study',

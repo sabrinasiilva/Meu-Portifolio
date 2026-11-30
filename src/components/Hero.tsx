@@ -29,7 +29,7 @@ export function Hero() {
 
         <div>
           <h1 className="text-5xl leading-[1.05] font-semibold tracking-tight sm:text-6xl">Sabrina Silva</h1>
-          <p className="text-gradient mt-2 w-fit text-2xl font-medium sm:text-3xl">{hero.role}</p>
+          <p className="text-accent mt-2 w-fit text-2xl font-medium sm:text-3xl">{hero.role}</p>
         </div>
 
         <p className="text-xl font-medium sm:text-2xl">{hero.tagline}</p>

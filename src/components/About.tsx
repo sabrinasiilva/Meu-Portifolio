@@ -1,13 +1,13 @@
 import { Languages, MapPin } from 'lucide-react'
 import { usePreferences } from '../context/Preferences'
-import { Reveal, Section } from './ui'
+import { Section } from './ui'
 
 export function About() {
   const { about: a } = usePreferences().t
 
   return (
     <Section id="about" title={a.title}>
-      <Reveal className="flex max-w-2xl flex-col gap-4 text-lg leading-relaxed">
+      <div className="flex max-w-2xl flex-col gap-4 text-lg leading-relaxed">
         {a.paragraphs.map(texto => (
           <p key={texto}>{texto}</p>
         ))}
@@ -19,7 +19,7 @@ export function About() {
             <Languages className="size-4" aria-hidden /> {a.languages}
           </li>
         </ul>
-      </Reveal>
+      </div>
     </Section>
   )
 }
