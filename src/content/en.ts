@@ -88,7 +88,7 @@ export const en: Content = {
       {
         name: 'Pista',
         description:
-          'AI tutor for the ENEM exam that never gives the answer away: when students get it wrong, an LLM (Gemini) asks questions until they find their own mistake. Guardrails against answer leaks and prompt manipulation, plus automated model evaluation: 0 leaks in 46 messages. 179 official questions, all reviewed.',
+          'AI tutor for the ENEM exam that never gives the answer away: when students get it wrong, Gemini asks questions until they find their own mistake. I built automated tests to check whether the AI lets the answer slip: none of the 46 tested messages did. 179 official questions, all reviewed.',
         tags: ['Gemini API', 'FastAPI', 'PostgreSQL', 'React', 'TypeScript', 'Docker'],
         image: 'pista.png',
         imageAlt: 'Pista home page, with an example hint answering a student mistake',
@@ -159,7 +159,7 @@ export const en: Content = {
       {
         icon: 'code',
         title: 'In projects',
-        tags: ['JavaScript', 'HTML/CSS', 'Python', 'Flask', 'Java', 'Servlet/JSP', 'Dart', 'Flutter', 'GitHub Actions', 'MySQL', 'PostgreSQL', 'SQLite', 'Firebase', 'Gemini API', 'FastAPI', 'Docker', 'LLM evaluation', 'pytest'],
+        tags: ['JavaScript', 'HTML/CSS', 'Python', 'Flask', 'PHP', 'Java', 'Servlet/JSP', 'Dart', 'Flutter', 'GitHub Actions', 'MySQL', 'PostgreSQL', 'SQLite', 'Firebase', 'Gemini API', 'FastAPI', 'Docker', 'LLM evaluation', 'pytest'],
       },
       {
         icon: 'study',
@@ -172,7 +172,7 @@ export const en: Content = {
     title: 'About',
     paragraphs: [
       'I started coding in a technical high school program at ETEC and moved on to Software Engineering at UMC. Today, at Populis, I work between business and code: I model HR and payroll processes in BPMN, turn them into workflows and build the screens people use.',
-      'I like understanding systems end to end. That is why I have worked on front-end, back-end, mobile and testing, CO2Bank is where I started working with AI, and with Pista I went deeper: guardrails, LLM evaluation and latency. Infrastructure is the next area I want to explore.',
+      'I like understanding systems end to end. That is why I have worked on front-end, back-end, mobile and testing, CO2Bank is where I started working with AI, and with Pista I went deeper: keeping the AI from giving the answer away, testing how it behaves and making it respond faster. Infrastructure is the next area I want to explore.',
       'Outside work, I build tools to solve my own problems, like the practice quizzes I use to study for my university exams.',
     ],
     location: 'Itaquaquecetuba, São Paulo – Brazil',

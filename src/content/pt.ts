@@ -88,7 +88,7 @@ export const pt: Content = {
       {
         name: 'Pista',
         description:
-          'Tutor de ENEM com IA que não entrega a resposta: quando o aluno erra, um LLM (Gemini) faz perguntas até ele achar o próprio erro. Guardrails contra vazamento da resposta e manipulação do prompt, e avaliação automática do modelo: 0 vazamentos em 46 mensagens. 179 questões oficiais revisadas.',
+          'Tutor de ENEM com IA que não entrega a resposta: quando o aluno erra, o Gemini faz perguntas até ele achar o próprio erro. Criei testes automáticos para conferir se a IA deixa escapar a resposta: nenhuma das 46 mensagens testadas entregou. 179 questões oficiais revisadas.',
         tags: ['Gemini API', 'FastAPI', 'PostgreSQL', 'React', 'TypeScript', 'Docker'],
         image: 'pista.png',
         imageAlt: 'Página inicial do Pista, com um exemplo de pista respondendo ao erro do aluno',
@@ -159,7 +159,7 @@ export const pt: Content = {
       {
         icon: 'code',
         title: 'Em projetos',
-        tags: ['JavaScript', 'HTML/CSS', 'Python', 'Flask', 'Java', 'Servlet/JSP', 'Dart', 'Flutter', 'GitHub Actions', 'MySQL', 'PostgreSQL', 'SQLite', 'Firebase', 'Gemini API', 'FastAPI', 'Docker', 'Avaliação de LLMs', 'pytest'],
+        tags: ['JavaScript', 'HTML/CSS', 'Python', 'Flask', 'PHP', 'Java', 'Servlet/JSP', 'Dart', 'Flutter', 'GitHub Actions', 'MySQL', 'PostgreSQL', 'SQLite', 'Firebase', 'Gemini API', 'FastAPI', 'Docker', 'Avaliação de LLMs', 'pytest'],
       },
       {
         icon: 'study',
@@ -172,7 +172,7 @@ export const pt: Content = {
     title: 'Sobre',
     paragraphs: [
       'Comecei a programar no técnico da ETEC e segui para Engenharia de Software na UMC. Hoje, na Populis, trabalho entre o negócio e o código: modelo processos de RH e folha em BPMN, transformo em workflows e desenvolvo as telas que as pessoas usam.',
-      'Gosto de entender o sistema de ponta a ponta. Por isso já passei por front-end, back-end, mobile e testes, com o CO2Bank comecei a trabalhar com IA, e no Pista fui mais fundo: guardrails, avaliação de LLMs e latência. Infraestrutura é a próxima área que quero explorar.',
+      'Gosto de entender o sistema de ponta a ponta. Por isso já passei por front-end, back-end, mobile e testes, com o CO2Bank comecei a trabalhar com IA, e no Pista fui mais fundo: impedir que a IA entregue a resposta, testar o comportamento dela e deixar o atendimento mais rápido. Infraestrutura é a próxima área que quero explorar.',
       'Fora do trabalho, crio ferramentas para resolver problemas meus, como os simulados que uso para estudar para as provas da faculdade.',
     ],
     location: 'Itaquaquecetuba, São Paulo – SP',
