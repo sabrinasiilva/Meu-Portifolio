@@ -112,13 +112,17 @@ export const pt: Content = {
         note: 'Conta demo: demo / demo123. O primeiro acesso pode levar uns 30 segundos.',
       },
       {
-        name: 'Sistema de Mercado',
+        name: 'Helpdesk',
         description:
-          'Sistema web de gestão de produtos com CRUD completo. Arquitetura MVC + DAO em Java, com consultas parametrizadas contra SQL Injection. Feito em dupla na disciplina de Implementação Orientada a Objetos.',
-        tags: ['Java', 'Servlet', 'JSP', 'MySQL', 'MVC'],
-        image: 'mercado.png',
-        imageAlt: 'Tela de cadastro de produtos do Sistema de Mercado',
-        links: [{ label: 'Código', href: links.mercado.code }],
+          'Sistema de chamados de suporte com dois perfis: o usuário abre chamados e o técnico assume, comenta e muda o status. Histórico de cada mudança, busca e filtros, resumo com tempo médio de resolução e transações no banco. PHP puro com PDO, sem framework.',
+        tags: ['PHP', 'MySQL', 'PDO', 'HTML', 'CSS'],
+        image: 'helpdesk.png',
+        imageAlt: 'Lista de chamados do Helpdesk vista pelo técnico, com status, prioridade e tempo médio de resolução',
+        links: [
+          { label: 'Ver online', href: links.helpdesk.live, primary: true },
+          { label: 'Código', href: links.helpdesk.code },
+        ],
+        note: 'Conta demo de técnico: tecnico@helpdesk.local / tecnico123.',
       },
     ],
   },

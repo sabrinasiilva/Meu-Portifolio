@@ -22,7 +22,8 @@ export const links = {
     live: 'https://finpro-flo8.onrender.com',
     code: 'https://github.com/sabrinasiilva/FinPro',
   },
-  mercado: {
-    code: 'https://github.com/sabrinasiilva/Sistema-Mercado',
+  helpdesk: {
+    live: 'https://sabrinasiilva.alwaysdata.net',
+    code: 'https://github.com/sabrinasiilva/helpdesk-php',
   },
 }

@@ -112,13 +112,17 @@ export const en: Content = {
         note: 'Demo account: demo / demo123. The first load may take about 30 seconds.',
       },
       {
-        name: 'Market System',
+        name: 'Helpdesk',
         description:
-          'Web app for product management with full CRUD. MVC + DAO architecture in Java, with parameterized queries against SQL injection. Built in a pair for an Object-Oriented Programming course.',
-        tags: ['Java', 'Servlet', 'JSP', 'MySQL', 'MVC'],
-        image: 'mercado.png',
-        imageAlt: 'Product registration screen of the Market System',
-        links: [{ label: 'Code', href: links.mercado.code }],
+          'Support ticket system with two roles: users open tickets, and technicians take them, comment and change their status. Full change history, search and filters, a summary with average resolution time, and database transactions. Plain PHP with PDO, no framework.',
+        tags: ['PHP', 'MySQL', 'PDO', 'HTML', 'CSS'],
+        image: 'helpdesk.png',
+        imageAlt: 'Helpdesk ticket list as seen by a technician, with status, priority and average resolution time',
+        links: [
+          { label: 'Live demo', href: links.helpdesk.live, primary: true },
+          { label: 'Code', href: links.helpdesk.code },
+        ],
+        note: 'Technician demo account: tecnico@helpdesk.local / tecnico123.',
       },
     ],
   },
